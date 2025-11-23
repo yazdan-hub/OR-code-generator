@@ -1,0 +1,193 @@
+/* General Styling */
+body {
+    background: #e0e5ec; /* Soft base color for Neumorphism */
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif; /* Modern font */
+    color: #333;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+/* Container for Neumorphic effect */
+.container {
+    max-width: 900px;
+    background: #e0e5ec;
+    border-radius: 30px; /* More rounded edges */
+    padding: 50px;
+    box-shadow: 10px 10px 20px #a3b1c6, /* Dark shadow */
+                -10px -10px 20px #ffffff; /* Light shadow */
+    transition: all 0.4s ease;
+}
+
+/* Headings */
+h1 {
+    font-weight: 800;
+    color: #36454F; /* Darker, professional color */
+    margin-bottom: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 2.2rem;
+}
+
+/* Form Elements */
+.form-label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Input Fields (Soft Inset Neumorphism) */
+.form-control, .input-group-text, .form-range {
+    background-color: #e0e5ec;
+    border: none;
+    border-radius: 15px;
+    padding: 12px 15px;
+    box-shadow: inset 5px 5px 10px #c8d0e7,
+                inset -5px -5px 10px #ffffff;
+    transition: all 0.3s ease;
+    color: #333;
+}
+
+.form-control:focus {
+    box-shadow: inset 2px 2px 5px #c8d0e7,
+                inset -2px -2px 5px #ffffff,
+                0 0 5px rgba(0, 123, 255, 0.5); /* Subtle focus glow */
+    background-color: #f0f5f9;
+}
+
+.input-group-text {
+    border-radius: 15px 0 0 15px !important;
+    padding: 12px 15px;
+}
+
+/* QR Display Container (Raised Neumorphism) */
+.qr-container {
+    background: #e0e5ec;
+    border-radius: 25px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 350px;
+    box-shadow: 8px 8px 16px #a3b1c6,
+                -8px -8px 16px #ffffff;
+    margin-top: 20px;
+}
+
+/* QR Canvas Style */
+#qrCode {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    padding: 10px;
+    background-color: white; /* Clear background for the canvas */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+/* Buttons (Neumorphic Press Effect) */
+.btn-action, .btn-generate {
+    padding: 12px 20px;
+    margin-top: 15px;
+    font-weight: 700;
+    border-radius: 15px;
+    border: none;
+    box-shadow: 6px 6px 12px #a3b1c6, 
+                -6px -6px 12px #ffffff;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.btn-action:hover, .btn-generate:hover {
+    box-shadow: 3px 3px 6px #a3b1c6, 
+                -3px -3px 6px #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Neumorphic Press Effect on Click */
+.btn-action:active, .btn-generate:active {
+    box-shadow: inset 3px 3px 6px #a3b1c6, 
+                inset -3px -3px 6px #ffffff;
+    transform: translateY(1px);
+}
+
+.btn-download {
+    background-color: #28a745; /* Green */
+    color: white;
+}
+
+.btn-whatsapp {
+    background-color: #25D366; /* WhatsApp Green */
+    color: white;
+}
+
+.btn-discord {
+    background-color: #7289DA; /* Discord Purple */
+    color: white;
+}
+
+/* Footer Styling */
+footer {
+    background: #e0e5ec;
+    border-radius: 0 0 30px 30px;
+    padding: 25px 40px;
+    text-align: center;
+    margin-top: 30px;
+    box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.05); /* Subtle separation */
+}
+
+footer p {
+    margin-top: 15px;
+    font-weight: 500;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.social-links a {
+    color: #555;
+    margin: 0 15px;
+    font-size: 1.6rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #007bff;
+    transform: translateY(-2px);
+}
+
+/* Color Input Specific Styling */
+input[type="color"] {
+    height: 45px;
+    padding: 5px;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch {
+    border: none;
+    border-radius: 10px;
+}
+
+/* Range Input Styling */
+input[type="range"] {
+    height: 25px;
+    padding: 0;
+}
+
+/* Output for size */
+#sizeOutput {
+    display: block;
+    text-align: center;
+    font-weight: 700;
+    color: #007bff;
+    margin-top: 5px;
+}
